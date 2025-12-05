@@ -1,0 +1,10 @@
+// ...existing code...
+{
+  "homepage": "https://github.com/Neath223",
+  "scripts": {
+    // ...existing code...
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
+  }
+}
+// ...existing code...
